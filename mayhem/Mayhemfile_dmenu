@@ -1,0 +1,9 @@
+project: savantenvs/rofi
+target: dmenu
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dmenu/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dmenu
+    libfuzzer: true
+    timeout: 5

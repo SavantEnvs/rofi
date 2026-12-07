@@ -1,0 +1,5 @@
+
+ssh host
+12 firefox
+3 emacs ~/notes.txt
+1 ssh host

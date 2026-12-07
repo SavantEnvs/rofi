@@ -1,0 +1,13 @@
+configuration {
+  modi: "drun,ssh";
+  show-icons: true;
+  matching: "fuzzy";
+  drun { display-name: "apps"; }
+  timeout { delay: 15; action: "kb-cancel"; }
+}
+@media ( min-width: 120ch ) { window { width: 50%; } }
+* { bg: #282828ff; fg: rgba(235,219,178,90%); border: 2px dash; font: "mono 12"; }
+window { location: center; anchor: north; padding: calc( 10px + 5% ); background-color: @bg; children: [ inputbar, listview ]; }
+element-text { highlight: bold underline italic #ff0000; vertical-align: 0.5; }
+listview { lines: 8; columns: 2; fixed-height: true; flow: horizontal; }
+inputbar { children: [prompt, entry]; text-color: inherit; }

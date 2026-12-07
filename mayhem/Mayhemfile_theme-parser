@@ -1,0 +1,9 @@
+project: savantenvs/rofi
+target: theme-parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/theme-parser/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_theme_parser
+    libfuzzer: true
+    timeout: 5

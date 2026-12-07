@@ -1,0 +1,9 @@
+project: savantenvs/rofi
+target: drun-desktop
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/drun-desktop/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_drun_desktop
+    libfuzzer: true
+    timeout: 5

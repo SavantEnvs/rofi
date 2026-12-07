@@ -1,0 +1,9 @@
+project: savantenvs/rofi
+target: ssh-mode
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ssh-mode/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ssh_mode
+    libfuzzer: true
+    timeout: 5

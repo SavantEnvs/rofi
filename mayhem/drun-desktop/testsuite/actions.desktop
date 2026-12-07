@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Name=Fuzz Editor
+Name[de]=Fuzz Bearbeiter
+GenericName=Text Editor
+Comment=Edit <b>text</b> & more
+Exec=fuzzedit %F
+Icon=accessories-text-editor
+Categories=Utility;TextEditor;
+Keywords=text;editor;
+OnlyShowIn=GNOME;KDE;
+StartupWMClass=fuzzedit
+Path=/tmp
+Terminal=false
+Actions=new-window;private;
+
+[Desktop Action new-window]
+Name=New Window
+Exec=fuzzedit --new-window
+
+[Desktop Action private]
+Name=Private
+Exec=fuzzedit --private

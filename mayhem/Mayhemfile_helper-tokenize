@@ -1,0 +1,9 @@
+project: savantenvs/rofi
+target: helper-tokenize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/helper-tokenize/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_helper_tokenize
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,1 @@
+ssh {host}[ -p {port}] {missing}[ x{missing}]

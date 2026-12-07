@@ -1,0 +1,9 @@
+project: savantenvs/rofi
+target: history
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/history/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_history
+    libfuzzer: true
+    timeout: 5
